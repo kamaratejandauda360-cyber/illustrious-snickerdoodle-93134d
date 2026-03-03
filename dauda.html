@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAWISH TECH SOLUTIONS | SOFTWARE DEVELOPER & GRAPHIC DESIGNER</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+    --bg:#0b0f19;
+    --card:rgba(255,255,255,0.05);
+    --border:rgba(255,255,255,0.12);
+    --gradient:linear-gradient(135deg,#6366f1,#06b6d4);
+    --text:#f1f5f9;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:var(--gradient);
+    filter:blur(180px);
+    top:-200px;
+    left:-200px;
+    opacity:0.25;
+    z-index:-1;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:120px 0;
+}
+
+h2{
+    font-size:2.4rem;
+    text-align:center;
+    margin-bottom:60px;
+    background:var(--gradient);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    backdrop-filter:blur(15px);
+    background:rgba(11,15,25,0.75);
+    border-bottom:1px solid var(--border);
+    padding:20px 0;
+    z-index:1000;
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    font-weight:700;
+    font-size:1.1rem;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.nav-links a{
+    color:var(--muted);
+    transition:0.3s;
+    font-size:0.95rem;
+}
+
+.nav-links a:hover{
+    color:#fff;
+}
+
+.hero{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:40px;
+}
+
+.hero img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid var(--gradient);
+    justify-self:center;
+}
+
+.hero-text{
+    text-align:left;
+}
+
+.hero-text h1{
+    font-size:3rem;
+    line-height:1.2;
+}
+
+.hero-text h1 span{
+    background:var(--gradient);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-text p{
+    color:var(--muted);
+    margin:20px 0;
+}
+
+.btn{
+    padding:12px 30px;
+    border-radius:50px;
+    font-weight:500;
+    display:inline-block;
+    margin:10px 0;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:var(--gradient);
+    color:#fff;
+    text-decoration:none;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(99,102,241,0.4);
+}
+
+.card{
+    background:var(--card);
+    backdrop-filter:blur(20px);
+    border:1px solid var(--border);
+    padding:35px;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:rgba(99,102,241,0.5);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* MOBILE OPTIMIZATIONS */
+@media(max-width:900px){
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+    .hero-text{
+        text-align:center;
+    }
+}
+
+@media(max-width:600px){
+    h2{
+        font-size:2rem;
+    }
+    .hero-text h1{
+        font-size:2.2rem;
+    }
+    .nav-links{
+        flex-direction:column;
+        gap:15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="container nav-container">
+    <div class="logo">DAWISH TECH SOLUTIONS</div>
+    <div class="nav-links">
+    </div>
+</div>
+</nav>
+
+<section class="hero">
+    <img src="admin1.jpeg" alt="Sahr Pessima">
+    <div class="hero-text">
+        <h1><span>SOFTWARE DEVELOPER</span><br>& GRAPHIC DESIGNER</h1>
+        <p>
+            I am a passionate Software Developer and Graphic Designer with a strong interest in building innovative digital solutions and creating visually compelling designs. I specialize in developing efficient, user-friendly applications while combining creativity and technical skills to deliver impactful results.
+        </p>
+        <a href="#experience" class="btn btn-primary">View Experience</a>
+    </div>
+</section>
+
+<section id="about">
+<div class="container reveal">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a results-driven Network Administrator and NOC Engineer with a strong
+            background in enterprise network infrastructure, systems monitoring, and
+            full-stack web development. I specialize in configuring and maintaining
+            MikroTik RouterOS environments, implementing secure firewall and NAT
+            policies, and ensuring network stability through proactive monitoring
+            with Zabbix.
+        </p>
+
+        <br>
+
+        <p>
+            In my NOC role, I focus on uptime optimization, incident response,
+            bandwidth management, SLA compliance, and performance troubleshooting.
+            I analyze network traffic patterns, resolve outages efficiently, and
+            implement preventive measures to reduce recurring faults.
+        </p>
+
+        <br>
+
+        <p>
+            Beyond networking, I design and develop scalable web-based systems using
+            HTML, CSS, JavaScript, PHP, and MySQL — building secure authentication
+            systems, inventory management platforms, and audit workflow solutions.
+        </p>
+
+        <br>
+    </div>
+</div>
+</section>
+
+<section id="network">
+<div class="container reveal">
+    <h2>Network & Infrastructure</h2>
+    <div class="grid">
+        <div class="card">MikroTik RouterOS • Firewall • NAT • VLAN • QoS</div>
+        <div class="card">Winbox Administration • Routing • Security Policies</div>
+        <div class="card">Zabbix Monitoring • Alerts • Triggers • Observability</div>
+        <div class="card">NOC Operations • Incident Response • SLA Monitoring</div>
+        <div class="card">TCP/IP • DNS • DHCP • Subnetting</div>
+        <div class="card">Bandwidth Management • Traffic Shaping • Queue Trees</div>
+    </div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container reveal">
+    <h2>Skills & Expertise</h2>
+    <div class="grid">
+        <div class="card"><strong>Frontend:</strong> HTML • CSS • JavaScript • Bootstrap</div>
+        <div class="card"><strong>Backend:</strong> PHP • MySQL • Secure Auth</div>
+        <div class="card"><strong>Networking:</strong> MikroTik RouterOS • Firewall • NAT • VLAN • QoS</div>
+        <div class="card"><strong>Monitoring:</strong> Zabbix • Alerts • Dashboard • SLA</div>
+        <div class="card"><strong>NOC:</strong> Incident Response • Bandwidth Management • Routing</div>
+    </div>
+</div>
+</section>
+
+<section id="experience">
+<div class="container reveal">
+    <h2>Professional Experience</h2>
+    <div class="card">
+        <h3>Network Administrator & NOC Engineer</h3>
+        <p>
+            • Configure and maintain MikroTik routers<br>
+            • Implement firewall and NAT policies<br>
+            • Monitor infrastructure using Zabbix<br>
+            • Diagnose outages and resolve performance issues<br>
+            • Maintain uptime and SLA compliance
+        </p>
+    </div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container reveal">
+    <h2>Projects & Systems</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Stores Inventory System</h3>
+            <p>Full-stack system to track stock, transactions, and generate reports using PHP & MySQL.</p>
+        </div>
+        <div class="card">
+            <h3>Internal Audit Platform</h3>
+            <p>Designed and implemented audit workflow for Milton Margai Technical University with role-based access.</p>
+        </div>
+        <div class="card">
+            <h3>Network Monitoring Setup</h3>
+            <p>Configured Zabbix to monitor network devices and servers, with alert triggers and dashboards.</p>
+        </div>
+        <div class="card">
+            <h3>MikroTik NOC Automation</h3>
+            <p>Automated router configuration and monitoring scripts for enterprise-grade networks.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="container reveal">
+    <h2>Certifications & Training</h2>
+    <div class="grid">
+        <div class="card">MikroTik Certified Network Associate (MTCNA)</div>
+        <div class="card">Zabbix Certified Specialist</div>
+        <div class="card">CCNA Routing & Switching (optional)</div>
+        <div class="card">IT Security & Network Monitoring Training</div>
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container reveal">
+    <h2>Contact</h2>
+    <div class="card" style="text-align:center;">
+        <a href="https://mail.google.com/mail/?view=cm&to=pessimamilton@gmail.com&su=Portfolio%20Contact&body=Hello%20Sahr," target="_blank" class="btn btn-primary">Email Me</a>
+    </div>
+</div>
+</section>
+
+<footer>
+© 2026 DAUDA TECH SOLUTIONS | SOFTWARE Developer & GRAPHIC DESIGNER
+</footer>
+
+<script>
+function revealOnScroll(){
+    const reveals=document.querySelectorAll('.reveal');
+    reveals.forEach(el=>{
+        const windowHeight=window.innerHeight;
+        const elementTop=el.getBoundingClientRect().top;
+        if(elementTop<windowHeight-100){
+            el.classList.add('active');
+        }
+    });
+}
+window.addEventListener('scroll',revealOnScroll);
+</script>
+
+</body>
+
+</html>
+
+
